@@ -4,8 +4,8 @@ NikoTools 是 IntelliJ Platform IDE 的自定义脚本插件。保存常用命�
 
 NikoTools is a custom script plugin for IntelliJ Platform IDEs. Save recurring commands, collect inputs through parameter forms, and inspect results in the current project's Run console.
 
-- [中文使用指南](zh-CN.md)
-- [English user guide](en-US.md)
+- [中文使用指南](UserGuide-zh-CN.md)
+- [English user guide](UserGuide-en-US.md)
 
 本文档对应当前项目版本 **0.1.2**。界面当前使用中文；英文指南保留实际界面名称并给出英文解释。
 
