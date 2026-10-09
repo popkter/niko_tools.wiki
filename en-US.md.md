@@ -1,6 +1,6 @@
 # NikoTools English User Guide
 
-[Languages](README.md) · [中文](zh-CN.md) · [Project README](../../README.md)
+[Languages](README.md) · [中文](zh-CN.md)
 
 This guide describes **0.1.2** and reflects the current implementation. NikoTools saves recurring scripts, generates parameter forms before execution, and displays results in the IDE's native Run console. Scripts and tool paths are shared across projects in the same IDE configuration. Working directories, file browsing, and Android device selection use the current project window.
 
