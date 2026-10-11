@@ -1,6 +1,6 @@
 # NikoTools 中文使用指南
 
-[语言选择](README.md) · [English](en-US.md) 
+[语言选择](README.md) · [English](UserGuide-en-US.md) 
 
 本指南对应 **0.1.4**，依据当前插件实现编写。NikoTools 将常用脚本保存为列表，执行前生成参数表单，并在 IDE 原生 Run 控制台显示结果。脚本库与环境路径属于 IDE 用户级配置，跨项目共享；执行时的工作目录、参数文件选择和 Android 设备来自当前项目窗口。
 
